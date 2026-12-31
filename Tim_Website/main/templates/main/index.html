@@ -943,15 +943,7 @@
                     </div>
 
                     <div class="research-media">
-                        {% comment %}
-                            To add the video: put the file in static/main/files/ (for example real02.mp4),
-                            then replace the placeholder div below with a video tag like the Dialess one:
-                            video class="modal-video", src = static 'main/files/real02.mp4', controls playsinline preload="metadata"
-                        {% endcomment %}
-                        <div class="research-video-slot">
-                            <i class="fas fa-circle-play"></i>
-                            <p>Video coming soon</p>
-                        </div>
+                        <video class="modal-video research-video" src="{% static 'main/files/real02-video.mp4' %}" poster="{% static 'main/img/real02-poster.jpg' %}" controls playsinline preload="metadata"></video>
                     </div>
                 </article>
             </div>
